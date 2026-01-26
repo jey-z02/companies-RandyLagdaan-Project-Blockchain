@@ -143,8 +143,8 @@ docker run --name blockchain-db   -e POSTGRES_PASSWORD=yourpassword   -p 5432:54
 
 ## 👨‍💻 Author
 
-**YADAYADA (lachel03)**  
-💼 [GitHub Profile](https://github.com/lachel03)  
+**YADAYADA (jey-z02)**  
+
 📄 Licensed under the [MIT License](LICENSE)
 
 ---
